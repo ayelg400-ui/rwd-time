@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Your Free Rewards - PayPal & Google Play</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .container {
+      background: rgba(255,255,255,0.08);
+      border-radius: 25px;
+      padding: 35px 25px;
+      width: 95%;
+      max-width: 480px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #00ffcc;
+      margin-bottom: 10px;
+      animation: float 2.5s infinite alternate;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-6px); }
+    }
+
+    p {
+      font-size: 1rem;
+      color: #ddd;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .reward-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .reward-box {
+      background: rgba(255,255,255,0.12);
+      border-radius: 15px;
+      padding: 20px 10px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 8px rgba(0,255,204,0.1);
+    }
+
+    .reward-box:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.18);
+      box-shadow: 0 0 15px rgba(0,255,204,0.3);
+    }
+
+    .reward-box img {
+      width: 80px;
+      margin-bottom: 10px;
+      animation: pulse 2.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.9; }
+    }
+
+    .reward-box h3 {
+      color: #00ffcc;
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .reward-box p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #00ffcc, #00b3ff);
+      color: #000;
+      padding: 15px 35px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: bounce 2s infinite;
+      box-shadow: 0 0 15px rgba(0,255,204,0.4);
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #fff, #00ffcc);
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(0,255,204,0.8);
+    }
+
+    .cta-text {
+      margin-top: 15px;
+      font-size: 1rem;
+      color: #00ffcc;
+      font-weight: 500;
+      animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    footer {
+      font-size: 0.8rem;
+      color: #aaa;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Choose Your Free Reward!</h1>
+    <p>Pick your favorite reward below and complete one quick step to unlock your free gift instantly!</p>
+
+    <div class="reward-grid">
+      <div class="reward-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal Gift Card" />
+        <h3>$50 PayPal Gift Card</h3>
+        <p>Instant money to your PayPal account 💰</p>
+      </div>
+      <div class="reward-box">
+        <img src="https://images.seeklogo.com/logo-png/15/2/google-play-logo-png_seeklogo-157971.png" alt="Google Play Gift Card" />
+        <h3>$50 Google Play Card</h3>
+        <p>Buy games, apps & in-game items 🎮</p>
+      </div>
+    </div>
+
+    <!-- 🔒 ضع هنا رابط الـContent Locker الخاص بك -->
+    <a href="https://redirectapps.org/cl/i/ex8vpq" class="btn">Claim My Reward</a>
+
+    <div class="cta-text">⚡ Limited-time only – rewards go fast!</div>
+    <footer>© 2025 Rewards Center | All rights reserved.</footer>
+  </div>
+</body>
+</html>
